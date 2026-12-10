@@ -13,4 +13,7 @@ Run all three by typing 'python [file name]'
 The painting program has three inputs: press 'd' to draw a painting, 's' to infinitely draw paintings, and click the window in order to close the program.
 
 # a3
-This folder contains all my projects from my Python Projects 3 assignment.
+This folder contains all my projects from my Python Projects 3 assignment. 
+It contains a podomoro app, an app that will take any inputted word and give you the nato spelling of it, and a mile to kilometer converter.
+You can find all requirements for each in their respective uv.lock files
+In order to run, just go into the top level of each project and run python main.py
