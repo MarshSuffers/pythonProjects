@@ -28,3 +28,7 @@ In order to run the workout tracker, just enter the main folder, run the main.py
 
 # a5
 This folder contains all my projects from my Python Projects 5 assignment.
+It contains an amazon price tracker, and a program that scrapes the top 100 movies off a site.
+You can find all requirements for each in their respective uv.lock files.
+In order to run the price tracker, create a .env with your email, an app password for your email, and your correct smtp address, and then run python main.py
+In order to run the movies project, just run python main.py. It should then generate you a txt file.
